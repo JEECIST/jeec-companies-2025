@@ -37,13 +37,13 @@ section {
 
 .deadline h3 {
   padding-top: 3rem;
-  font-size: 1.5rem;
+  font-size: clamp(1.1rem, 4vw, 1.5rem);
   font-weight: 800;
 }
 
 .deadline p {
-  padding-top: 2rem;
-  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  padding-top: 1rem;
+  font-size: clamp(1.5rem, 6vw, 3.5rem);
   font-weight: 900;
 }
 
@@ -56,6 +56,18 @@ section {
 @media screen and (max-width: 600px) {
   .section-divider {
     height: 40px;
+  }
+
+  section {
+    padding: 2rem 3ch 6rem 3ch;
+  }
+
+  section h2 {
+    font-size: 1.6rem;
+  }
+
+  .deadline h3 {
+    padding-top: 2rem;
   }
 }
 </style>

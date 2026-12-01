@@ -64,8 +64,8 @@ function switchLocale() {
 .nav-bar {
   position: relative;
   z-index: 100;
-  max-width: max-content;
-  width: calc(100% - 2ch);
+  max-width: calc(100% - 2ch);
+  width: 880px;
   margin: 0 auto;
   background-color: var(--c-bg-lighter);
   color: var(--c-ft-light);
@@ -86,14 +86,19 @@ function switchLocale() {
   overflow-x: auto;
 }
 
-#nav-scroll::-webkit-scrollbar {
-  height: 0;
+#nav-scroll {
+  position: relative;
+  margin: 0 3ch;
+  display: flex;
+  overflow-x: auto;
+  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
 }
 
 ul {
   display: flex;
+  justify-content: space-evenly;
+  flex: 1 0 auto;
   gap: 3ch;
-  flex-shrink: 0;
 }
 
 ul li {

@@ -101,5 +101,20 @@ section {
     max-width: none;
   }
 }
+
+@media screen and (max-width: 900px) {
+  .circuit-traces {
+    width: 10rem;
+    top: 1rem;
+    opacity: 0.5;
+    z-index: 0;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .circuit-traces {
+    display: 5rem;
+  }
+}
 </style>
 

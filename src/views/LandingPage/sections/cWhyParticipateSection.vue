@@ -93,6 +93,13 @@ section>p {
   .flex-wrapper {
     grid-template-columns: repeat(2, 1fr);
   }
+
+    .circuit-traces {
+    width: 10rem;
+    top: 1rem;
+    opacity: 0.5;
+    z-index: 0;
+  }
 }
 
 @media screen and (max-width: 600px) {
@@ -100,16 +107,31 @@ section>p {
     height: 40px;
   }
 
+ .flex-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding: 2rem 1.5rem;
+  }
+
   .flex-wrapper .card {
-    padding: 2rem 1ch;
+    padding: 1.2rem 1ch;
+    gap: 1rem;
+  }
+
+  .flex-wrapper .card img {
+    width: 3rem;
+    height: 3rem;
   }
 
   .flex-wrapper .card p {
-    width: 12ch;
+    width: auto;
+    font-size: 0.8rem;
+    overflow-wrap: break-word;
   }
 
-  .flex-wrapper {
-    grid-template-columns: 1fr;
+  section > h2 {
+    font-size: 1.6rem;
+    padding: 0 2ch;
   }
 }
 </style>

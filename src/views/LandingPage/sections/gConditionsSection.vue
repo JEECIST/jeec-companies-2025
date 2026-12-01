@@ -56,6 +56,13 @@ section ul li::before {
   .section-divider {
     height: 60px;
   }
+
+  .circuit-traces {
+    width: 10rem;
+    top: 1rem;
+    opacity: 0.5;
+    z-index: 0;
+  }
 }
 
 @media screen and (max-width: 750px) {
@@ -71,6 +78,10 @@ section ul li::before {
   section ul {
     padding: 2rem 0;
   }
+
+  .circuit-traces {
+    display: 5rem;
+  }
 }
 
 @media screen and (max-width: 600px) {
@@ -80,6 +91,10 @@ section ul li::before {
 
   section h2 {
     padding-top: 2rem;
+  }
+
+  .circuit-traces {
+    display: 5rem;
   }
 }
 </style>

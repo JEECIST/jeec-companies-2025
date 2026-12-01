@@ -174,12 +174,28 @@ section {
     grid-column: auto;
     grid-row: auto;
   }
+
+  .benefits {
+    padding: 1.5rem 2ch;
+  }
+
+  .benefits ul li p {
+    font-size: 0.8rem;
+  }
 }
 
 @media screen and (max-width: 750px) {
   .title-box {
     width: calc(100% - 5ch);
     padding: 2rem 3ch;
+  }
+
+  .traces {
+    width: 12rem;
+    opacity: 0.4;
+  }
+  .traces.right {
+    bottom: 10rem;
   }
 }
 </style>
